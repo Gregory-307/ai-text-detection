@@ -1,0 +1,26 @@
+# Data files
+*.csv
+*.json
+*.zip
+*.pkl
+*.h5
+*.txt
+
+# Binaries/installers
+*.exe
+
+# Documents (stay in OneDrive)
+*.pdf
+*.png
+*.jpg
+*.docx
+
+# Build artifacts
+__pycache__/
+*.pyc
+
+# Directories
+data/
+model*/
+ai_texts/
+human_texts/
